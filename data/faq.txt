@@ -1,0 +1,14 @@
+Q: What is Prompt Lab?
+A: Prompt Lab is a Streamlit workspace where users can test prompting techniques, compare outputs, and track latency and token usage.
+
+Q: Which model provider does this app use?
+A: This starter app is configured for the Gemini API using a Gemini API key stored in a local .env file.
+
+Q: Where is chat history stored?
+A: Conversation state is kept in Streamlit session state for the current session, and model call logs are stored in a local SQLite database.
+
+Q: What happens when the FAQ file does not contain an answer?
+A: The FAQ bot should respond with "I don't know based on the current FAQ file."
+
+Q: How should secrets be managed?
+A: Secrets such as API keys should be stored in environment variables or a local .env file and never hard-coded into source files.
